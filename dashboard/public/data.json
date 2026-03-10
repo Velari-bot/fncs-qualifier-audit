@@ -1,0 +1,954 @@
+{
+    "games": [
+        {
+            "game_id": "game2",
+            "placement": "2nd place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 357,
+                    "eliminations": 1,
+                    "time_alive": "22m 21s",
+                    "storm_damage": 677,
+                    "builds_placed": 97,
+                    "wood": 1525,
+                    "stone": 621,
+                    "metal": 678,
+                    "damage_received": 386,
+                    "accuracy": 14.5,
+                    "headshots": 3,
+                    "health_healed": 699,
+                    "shield_healed": 313
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 757,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 52.8
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 40.8
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 6.6
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 7.9
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 81.0
+                }
+            ],
+            "events": [
+                {
+                    "time": "02:07",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "Jesk39"
+                },
+                {
+                    "time": "08:39",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "woody 23\u01c3"
+                },
+                {
+                    "time": "19:39",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "flow state vozz"
+                },
+                {
+                    "time": "19:41",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "flow state vozz"
+                },
+                {
+                    "time": "20:53",
+                    "type": "knocked",
+                    "player": "blackgirlslikeme",
+                    "target": "tcz cris 2\u01c3"
+                },
+                {
+                    "time": "20:55",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "tcz cris 2\u01c3"
+                },
+                {
+                    "time": "22:45",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "zayyshawnn"
+                },
+                {
+                    "time": "22:53",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "zayyshawnn"
+                },
+                {
+                    "time": "23:09",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "KING PIECE BLOCK"
+                },
+                {
+                    "time": "23:16",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "KING PIECE BLOCK"
+                }
+            ]
+        },
+        {
+            "game_id": "game1",
+            "placement": "3rd place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 267,
+                    "eliminations": 2,
+                    "time_alive": "21m 51s",
+                    "storm_damage": 562,
+                    "builds_placed": 88,
+                    "wood": 80,
+                    "stone": 245,
+                    "metal": 140,
+                    "damage_received": 528,
+                    "accuracy": 8.6,
+                    "headshots": 0,
+                    "health_healed": 469,
+                    "shield_healed": 439
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 864,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 89.9
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 10.1
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 43.2
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 6.1
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 18.2
+                }
+            ],
+            "events": [
+                {
+                    "time": "12:35",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "G\u00e3tu"
+                },
+                {
+                    "time": "12:38",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "G\u00e3tu"
+                },
+                {
+                    "time": "20:44",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "Kuro Siuuuuuuuuu"
+                },
+                {
+                    "time": "21:25",
+                    "type": "knocked",
+                    "player": "blackgirlslikeme",
+                    "target": "TreGoCrazy."
+                },
+                {
+                    "time": "21:50",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "TreGoCrazy."
+                },
+                {
+                    "time": "22:17",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "The Clutch\u01c3"
+                },
+                {
+                    "time": "22:31",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "The Clutch\u01c3"
+                },
+                {
+                    "time": "22:38",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "M8 SEEBAS"
+                },
+                {
+                    "time": "22:44",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Fripyxx"
+                }
+            ]
+        },
+        {
+            "game_id": "game10",
+            "placement": "7th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 178,
+                    "eliminations": 1,
+                    "time_alive": "21m 22s",
+                    "storm_damage": 85,
+                    "builds_placed": 122,
+                    "wood": 705,
+                    "stone": 396,
+                    "metal": 460,
+                    "damage_received": 322,
+                    "accuracy": 7.5,
+                    "headshots": 0,
+                    "health_healed": 85,
+                    "shield_healed": 222
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 243,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 21.0
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 24.9
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 35.1
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 74.7
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 99.3
+                }
+            ],
+            "events": [
+                {
+                    "time": "15:52",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "im briskly"
+                },
+                {
+                    "time": "18:55",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "Prxdoulles1x"
+                },
+                {
+                    "time": "19:45",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "verzatyyy"
+                },
+                {
+                    "time": "22:02",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "\u041d\u0430z\u01c3"
+                },
+                {
+                    "time": "22:05",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "GLO emilio\u01c3"
+                },
+                {
+                    "time": "22:19",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "PRIME Lalito"
+                }
+            ]
+        },
+        {
+            "game_id": "game7",
+            "placement": "13th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 397,
+                    "eliminations": 1,
+                    "time_alive": "15m 4s",
+                    "storm_damage": 451,
+                    "builds_placed": 81,
+                    "wood": 200,
+                    "stone": 277,
+                    "metal": 258,
+                    "damage_received": 254,
+                    "accuracy": 20.4,
+                    "headshots": 1,
+                    "health_healed": 445,
+                    "shield_healed": 178
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 413,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 9.5
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 53.0
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 75.6
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 22.5
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 49.7
+                }
+            ],
+            "events": [
+                {
+                    "time": "03:07",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "FKS-f1"
+                },
+                {
+                    "time": "03:10",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "FKS-f1"
+                },
+                {
+                    "time": "03:13",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "S200Qsafge"
+                },
+                {
+                    "time": "04:19",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "hadesnochitas."
+                },
+                {
+                    "time": "04:25",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "hadesnochitas."
+                },
+                {
+                    "time": "15:53",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "Vynz_.destroyer"
+                },
+                {
+                    "time": "15:58",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "Vynz_.destroyer"
+                },
+                {
+                    "time": "20:56",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Ezeven777"
+                }
+            ]
+        },
+        {
+            "game_id": "game3",
+            "placement": "17th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 25,
+                    "eliminations": 0,
+                    "time_alive": "18m 47s",
+                    "storm_damage": 667,
+                    "builds_placed": 84,
+                    "wood": 120,
+                    "stone": 30,
+                    "metal": 0,
+                    "damage_received": 85,
+                    "accuracy": 20.0,
+                    "headshots": 0,
+                    "health_healed": 708,
+                    "shield_healed": 144
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 44,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 77.5
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 26.9
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 59.5
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 11.1
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 66.1
+                }
+            ],
+            "events": [
+                {
+                    "time": "17:41",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "wya zzzo8r 97"
+                },
+                {
+                    "time": "17:44",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "zRehanV7"
+                },
+                {
+                    "time": "19:41",
+                    "type": "eliminated",
+                    "player": "blackgirlslikeme",
+                    "target": "themselves"
+                }
+            ]
+        },
+        {
+            "game_id": "game9",
+            "placement": "17th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 123,
+                    "eliminations": 0,
+                    "time_alive": "18m 13s",
+                    "storm_damage": 301,
+                    "builds_placed": 117,
+                    "wood": 50,
+                    "stone": 50,
+                    "metal": 80,
+                    "damage_received": 386,
+                    "accuracy": 7.7,
+                    "headshots": 0,
+                    "health_healed": 289,
+                    "shield_healed": 334
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 284,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 93.9
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 18.4
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 55.4
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 48.8
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 92.3
+                }
+            ],
+            "events": [
+                {
+                    "time": "01:54",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "twitter scxrfn01"
+                },
+                {
+                    "time": "02:55",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "twitter scxrfn01"
+                },
+                {
+                    "time": "15:41",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Weewi\u00f3r"
+                },
+                {
+                    "time": "19:06",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "3XTRA PAUL"
+                },
+                {
+                    "time": "19:09",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "3XTRA PAUL"
+                },
+                {
+                    "time": "20:09",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "\u24b6-pplaalonso\u01c3"
+                }
+            ]
+        },
+        {
+            "game_id": "game4",
+            "placement": "22nd place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 96,
+                    "eliminations": 0,
+                    "time_alive": "10m 34s",
+                    "storm_damage": 620,
+                    "builds_placed": 58,
+                    "wood": 170,
+                    "stone": 80,
+                    "metal": 80,
+                    "damage_received": 449,
+                    "accuracy": 33.3,
+                    "headshots": 0,
+                    "health_healed": 677,
+                    "shield_healed": 210
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 92,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 16.1
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 75.3
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 35.3
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 94.9
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 47.5
+                }
+            ],
+            "events": [
+                {
+                    "time": "01:51",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "TD Chapita"
+                },
+                {
+                    "time": "02:52",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "TD Chapita"
+                },
+                {
+                    "time": "05:38",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "Manuel \u216a"
+                },
+                {
+                    "time": "05:43",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "Manuel \u216a"
+                },
+                {
+                    "time": "15:22",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "\u0299\u1d00\u026a\u029f\u1d0f\u1d1c\u1d1b \ua731\u1d1b\u1d00\u1d04\u1d0b\u1d22"
+                },
+                {
+                    "time": "15:24",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "\u0299\u1d00\u026a\u029f\u1d0f\u1d1c\u1d1b \ua731\u1d1b\u1d00\u1d04\u1d0b\u1d22"
+                },
+                {
+                    "time": "18:03",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "Troy IGL"
+                }
+            ]
+        },
+        {
+            "game_id": "game5",
+            "placement": "26th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 41,
+                    "eliminations": 0,
+                    "time_alive": "14m 8s",
+                    "storm_damage": 462,
+                    "builds_placed": 125,
+                    "wood": 90,
+                    "stone": 353,
+                    "metal": 60,
+                    "damage_received": 415,
+                    "accuracy": 16.7,
+                    "headshots": 0,
+                    "health_healed": 440,
+                    "shield_healed": 246
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 164,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 26.9
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 82.9
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 82.2
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 47.4
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 85.2
+                }
+            ],
+            "events": [
+                {
+                    "time": "04:02",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Plox Jericaspi 7"
+                },
+                {
+                    "time": "04:06",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Plox Jericaspi 7"
+                },
+                {
+                    "time": "14:50",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Kosu 23"
+                },
+                {
+                    "time": "14:56",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "Exscripted"
+                },
+                {
+                    "time": "15:00",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "tmp flixy"
+                }
+            ]
+        },
+        {
+            "game_id": "game8",
+            "placement": "41st place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 80,
+                    "eliminations": 0,
+                    "time_alive": "3m 7s",
+                    "storm_damage": 0,
+                    "builds_placed": 18,
+                    "wood": 0,
+                    "stone": 30,
+                    "metal": 30,
+                    "damage_received": 170,
+                    "accuracy": 50.0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 70
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 196,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 9.1
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 91.9
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 68.5
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 12.1
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 70.9
+                }
+            ],
+            "events": [
+                {
+                    "time": "02:12",
+                    "type": "knocked",
+                    "player": "whitegirlslikeme",
+                    "target": "escapefv"
+                },
+                {
+                    "time": "02:19",
+                    "type": "eliminated",
+                    "player": "whitegirlslikeme",
+                    "target": "escapefv"
+                },
+                {
+                    "time": "03:42",
+                    "type": "got knocked",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "paifu\u01c3"
+                },
+                {
+                    "time": "03:59",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "paifu\u01c3"
+                },
+                {
+                    "time": "03:59",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "paifu\u01c3"
+                }
+            ]
+        },
+        {
+            "game_id": "game6",
+            "placement": "48th place",
+            "date": "March 9, 2026",
+            "players": [
+                {
+                    "name": "blackgirlslikeme",
+                    "damage": 37,
+                    "eliminations": 0,
+                    "time_alive": "0m 0s",
+                    "storm_damage": 0,
+                    "builds_placed": 0,
+                    "wood": 0,
+                    "stone": 30,
+                    "metal": 0,
+                    "damage_received": 119,
+                    "accuracy": 14.3,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                },
+                {
+                    "name": "whitegirlslikeme",
+                    "damage": 60,
+                    "eliminations": 0,
+                    "damage_received": 0,
+                    "accuracy": 0,
+                    "headshots": 0,
+                    "health_healed": 0,
+                    "shield_healed": 0
+                }
+            ],
+            "zones": [
+                {
+                    "zone": 1,
+                    "surge_percent": 55.3
+                },
+                {
+                    "zone": 2,
+                    "surge_percent": 61.0
+                },
+                {
+                    "zone": 3,
+                    "surge_percent": 65.9
+                },
+                {
+                    "zone": 4,
+                    "surge_percent": 36.0
+                },
+                {
+                    "zone": 5,
+                    "surge_percent": 60.5
+                }
+            ],
+            "events": [
+                {
+                    "time": "01:33",
+                    "type": "got knocked",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "camreyli 222\u01c3"
+                },
+                {
+                    "time": "01:35",
+                    "type": "got eliminated",
+                    "player": "whitegirlslikeme",
+                    "aggressor": "camreyli 222\u01c3"
+                },
+                {
+                    "time": "01:35",
+                    "type": "got eliminated",
+                    "player": "blackgirlslikeme",
+                    "aggressor": "camreyli 222\u01c3"
+                }
+            ]
+        }
+    ],
+    "benchmarks": {
+        "bottom_bracket": {
+            "avg_damage": 192.66666666666666,
+            "avg_elims": 0.0,
+            "avg_accuracy": 13.5,
+            "avg_heals": 252.0
+        }
+    }
+}
